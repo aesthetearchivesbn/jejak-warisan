@@ -1,0 +1,7 @@
+[theme]
+base = "light"
+primaryColor = "#0F4C4A"            # deep teal
+backgroundColor = "#FBF6EC"         # cream
+secondaryBackgroundColor = "#F2E8D3" # warm cream (sidebar, inputs)
+textColor = "#1F2A2A"
+font = "sans serif"
